@@ -235,7 +235,7 @@ export const de = {
   contactDescription: 'Beschreibung',
   contactOptional: '(optional)',
   contactSend: 'Absenden',
-  contactEmailSubject: 'AbiAzubi Regional Anfrage',
+  contactEmailSubject: 'UniRegional Anfrage',
   contactConsentBefore: 'Ich habe die ',
   contactConsentLink: 'Datenschutzhinweise',
   contactConsentAfter: ' zur Kenntnis genommen.',

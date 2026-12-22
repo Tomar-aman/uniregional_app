@@ -235,7 +235,7 @@ export const en: Dictionary = {
   contactDescription: 'Description',
   contactOptional: '(optional)',
   contactSend: 'Send',
-  contactEmailSubject: 'AbiAzubi Regional Anfrage',
+  contactEmailSubject: 'UniRegional Anfrage',
   contactConsentBefore: 'I have read the ',
   contactConsentLink: 'privacy notice',
   contactConsentAfter: '.',
